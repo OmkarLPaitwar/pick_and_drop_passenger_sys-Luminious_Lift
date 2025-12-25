@@ -1,0 +1,65 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    background: rgb(58, 60, 60);
+    color: lightcyan;
+}
+
+form{
+    background:rgb(33, 42, 50);
+    border-radius: 40px;
+    border-left: solid lightgreen;
+    border-right: solid lightgreen;
+    /* box-shadow: 0px 0px 10px 0.1px white; */
+}
+
+.cont{
+    max-width: 45%;
+    margin-top: 10%;
+    border-radius: 40px;
+    /* box-shadow: 0px 0px 10px 0.1px white; */
+}
+
+.uname, .upass{
+    background: rgb(50, 54, 59);
+    color: lightcyan;
+}
+
+.uname:focus, .upass:focus{
+    background: rgb(50, 54, 59);
+    color:lightcyan;
+}
+
+.uname::placeholder, .upass::placeholder{
+    color: lightgray;
+}
+
+.fleg{
+    border-bottom:2px solid orange;
+}
+
+legend{
+    color:rgba(255, 255, 255, 0.86);
+    font-size: xx-large;
+}
+
+.bi-person-fill{
+    color: aqua;
+}
+
+i{
+    font-size: larger;
+}
+
+.li-btn:hover{
+    background: rgba(255, 255, 108, 0.879);
+}
+.li-btn::focus{
+    background: orange;
+}
+
+.li-btn{
+    font-weight: bolder;
+}
